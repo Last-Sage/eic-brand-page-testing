@@ -1,0 +1,168 @@
+---
+import { CircleUserRound } from 'lucide-astro';
+
+// Array of testimonial data to keep the template clean
+const testimonials = [
+  {
+    name: "@unseenbitxx",
+    rating: 5,
+    quote: "Hi! We absolutely loved the products we received from Eat India company. The quality was excellent, the flavors were authentic, and everything was so fresh. You can tell a lot of care goes into the preparation and packaging. It was such a satisfying experience, and I’d definitely recommend it to anyone looking for great taste and quality.",
+    color: "pink",
+  },
+  {
+    name: "Riya",
+    rating: 5,
+    quote: "Eat India truly delivers on taste and quality! The food was incredibly fresh, bursting with authentic flavors, and beautifully packaged. You can tell they take pride in every detail. A delightful experience I’ll definitely come back for!",
+    color: "purple",
+  },
+  {
+    name: "Harish",
+    rating: 4,
+    quote: "Eat India is a gem! The flavors are rich and authentic, the quality is excellent, and everything tastes freshly prepared. You can tell they put a lot of thought into both taste and presentation. It was such a satisfying experience. I’m already looking forward to my next order!",
+    color: "indigo",
+  },
+  {
+    name: "Priya Patel",
+    rating: 5,
+    quote: "Absolutely delicious! The products from Eat India arrived well-packed and full of authentic flavor. The freshness and quality stood out right away. It’s rare to find such care in preparation, and this company definitely delivers. A wonderful experience!",
+    color: "teal",
+  },
+  {
+    name: "Varsha",
+    rating: 5,
+    quote: "I can’t say enough good things about Eat India. Every product was flavorful, fresh, and beautifully packaged. The authenticity of the dishes really shined through. It felt like a true taste of India right at home. I’ll happily recommend them to friends and family.",
+    color: "pink",
+  },
+  {
+    name: "Shamil",
+    rating: 5,
+    quote: "Eat India exceeded my expectations! The ingredients tasted fresh, the spices were perfectly balanced, and the quality was top-notch. You can really feel the authenticity in every bite. I’ll definitely be ordering again, it was such a treat!",
+    color: "purple",
+  },
+  {
+    name: "Aysha Neha",
+    rating: 5,
+    quote: "Yellathum nallathayirnu. Tomato chili and classic Ann kudthal ishttayath 🥰 nalla flavor aanu that’s it 🥰",
+    color: "indigo",
+  },
+  {
+    name: "Ankit",
+    rating: 4,
+    quote: "I’m so impressed with Eat India! The food was packed with flavor, super fresh, and clearly made with love. Everything from the packaging to the taste showed such attention to detail. Highly recommend!",
+    color: "teal",
+  },
+];
+
+// Color mapping for Tailwind CSS classes
+const colorClasses = {
+  pink: {
+    border: "border-pink-100",
+    name: "text-pink-500",
+    location: "text-pink-400", // This class is now used for the icon color
+    stars: "text-pink-400",
+    quote: "text-pink-600",
+  },
+  purple: {
+    border: "border-purple-100",
+    name: "text-purple-600",
+    location: "text-purple-400",
+    stars: "text-purple-400",
+    quote: "text-purple-600",
+  },
+  indigo: {
+    border: "border-indigo-100",
+    name: "text-indigo-500",
+    location: "text-indigo-400",
+    stars: "text-indigo-400",
+    quote: "text-indigo-600",
+  },
+  teal: {
+    border: "border-teal-100",
+    name: "text-teal-500",
+    location: "text-teal-400",
+    stars: "text-teal-400",
+    quote: "text-teal-600",
+  },
+};
+---
+
+<section class="py-16 md:py-24 overflow-hidden">
+  <div class="container-max px-4">
+    <div class="text-center mb-12 md:mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-indigo-600">What Our Customers Say</h2>
+    </div>
+
+    <div class="scroller-container">
+      <div class="scroller-inner">
+        {
+          testimonials.map((testimonial) => {
+            const colors = colorClasses[testimonial.color];
+            return (
+              <div
+                class:list={[
+                  "flex-shrink-0 w-[350px] md:w-[400px] bg-neutral-50 p-8 rounded-xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all border",
+                  colors.border,
+                ]}
+              >
+                <div class="flex items-center mb-4">
+                  <CircleUserRound class:list={["w-12 h-12 mr-4 flex-shrink-0", colors.location]} stroke-width={1.5}/>
+                  <div>
+                    <h4 class:list={["font-semibold", colors.name]}>{testimonial.name}</h4>
+                  </div>
+                </div>
+                <div class:list={["mb-4", colors.stars]}>{"★".repeat(testimonial.rating)}{"☆".repeat(5 - testimonial.rating)}</div>
+                <p class:list={[colors.quote]}>"{testimonial.quote}"</p>
+              </div>
+            );
+          })
+        }
+        {
+          testimonials.map((testimonial) => {
+            const colors = colorClasses[testimonial.color];
+            return (
+              <div
+                class:list={[
+                  "flex-shrink-0 w-[350px] md:w-[400px] bg-neutral-50 p-8 rounded-xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all border",
+                  colors.border,
+                ]}
+                aria-hidden="true"
+              >
+                <div class="flex items-center mb-4">
+                   <CircleUserRound class:list={["w-12 h-12 mr-4 flex-shrink-0", colors.location]} stroke-width={1.5}/>
+                  <div>
+                    <h4 class:list={["font-semibold", colors.name]}>{testimonial.name}</h4>
+                  </div>
+                </div>
+                <div class:list={["mb-4", colors.stars]}>{"★".repeat(testimonial.rating)}{"☆".repeat(5 - testimonial.rating)}</div>
+                <p class:list={[colors.quote]}>"{testimonial.quote}"</p>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .scroller-container {
+    --scroller-animation-duration: 60s; /* Adjust speed here */
+  }
+
+  .scroller-inner {
+    display: flex;
+    gap: 1.5rem; /* Corresponds to gap-6 in Tailwind */
+    width: max-content;
+    animation: scroll var(--scroller-animation-duration) linear infinite;
+  }
+
+  .scroller-container:hover .scroller-inner {
+    animation-play-state: paused;
+  }
+
+  @keyframes scroll {
+    to {
+      transform: translateX(calc(-50% - 0.75rem)); /* 0.75rem is half the gap */
+    }
+  }
+</style>

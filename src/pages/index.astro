@@ -1,0 +1,27 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HeaderHero from "../components/Hero.astro";
+import Services from "../components/Services.astro";
+import Products from "../components/Products.astro";
+import Testimonials from "../components/Testimonials.astro";
+import Newsletter from "../components/Newsletter.astro";
+import Footer from "../components/Footer.astro";
+import About from "../components/About.astro";
+import FAQ from "../components/FAQ.astro";
+import Contact from "../components/Contact.astro";
+---
+<BaseLayout>
+  <div id="webcrumbs">
+    <div class="min-h-screen bg-neutral-50">
+      <HeaderHero />
+      <Services />
+      <Products />
+	  <About/>
+	  <FAQ/>
+      <Testimonials />
+      <Newsletter />
+	  <Contact/>
+      <Footer />
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,68 @@
+---
+import {BookHeart} from 'lucide-astro'
+import {Rose} from 'lucide-astro'
+import {Gift} from 'lucide-astro'
+import {Truck} from 'lucide-astro'
+import {ChevronRight} from 'lucide-astro'
+---
+
+<section id="services" class="py-16 md:py-24">
+  <div class="container-max px-4">
+    <div class="text-center mb-12 md:mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-purple-600">Bringing India's Flavors to You</h2>
+      <p class="mt-4 text-purple-500 max-w-2xl mx-auto">
+        From personal gifts to corporate events, we customize Indian snack experiences for every occasion.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+      <!-- Card 1 -->
+      <div class="bg-neutral-50 p-6 rounded-xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all border border-pink-100">
+        <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-purple-400 text-2xl"><BookHeart/></span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2 text-purple-600">Custom Orders</h3>
+        <p class="text-purple-500">Personalize your snack selection based on preferences, dietary restrictions, and flavor profiles.</p>
+        <a href="#" class="mt-4 inline-flex items-center text-purple-500 font-medium hover:text-purple-600">
+          Learn more <span class="material-symbols-outlined text-sm ml-1"><ChevronRight/></span>
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-neutral-50 p-6 rounded-xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all border border-lavender-100 border-purple-100">
+        <div class="w-14 h-14 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-pink-400 text-2xl"><Rose/></span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2 text-pink-500">Personalized Gifting</h3>
+        <p class="text-pink-500">Create thoughtful gift boxes with customized packaging and personalized messages for special occasions.</p>
+        <a href="#" class="mt-4 inline-flex items-center text-pink-500 font-medium hover:text-pink-600">
+          Learn more <span class="material-symbols-outlined text-sm ml-1"><ChevronRight/></span>
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-neutral-50 p-6 rounded-xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all border border-indigo-100">
+        <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-indigo-400 text-2xl"><Truck/></span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2 text-indigo-500">Bulk Orders</h3>
+        <p class="text-indigo-500">Perfect for events and large gatherings with special pricing and packaging options available.</p>
+        <a href="#" class="mt-4 inline-flex items-center text-indigo-500 font-medium hover:text-indigo-600">
+          Learn more <span class="material-symbols-outlined text-sm ml-1"><ChevronRight/></span>
+        </a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-neutral-50 p-6 rounded-xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all border border-purple-100">
+        <div class="w-14 h-14 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+          <span class="material-symbols-outlined text-purple-400 text-2xl"><Gift/></span>
+        </div>
+        <h3 class="text-xl font-semibold mb-2 text-purple-600">Corporate Gifting</h3>
+        <p class="text-purple-500">Impress clients and employees with unique Indian snack hampers featuring your company branding.</p>
+        <a href="#" class="mt-4 inline-flex items-center text-purple-500 font-medium hover:text-purple-600">
+          Learn more <span class="material-symbols-outlined text-sm ml-1"><ChevronRight/></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

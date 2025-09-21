@@ -1,0 +1,106 @@
+---
+import {Menu} from 'lucide-astro'
+import {Store} from 'lucide-astro'
+const navLinks = [
+  { href: "#", label: "Home" },
+  { href: "#services", label: "Services" },
+  { href: "#about", label: "About" },
+  { href: "#contact", label: "Contact" },
+];
+---
+<header class="relative overflow-hidden bg-gradient-to-r from-pink-100 to-purple-100">
+  <!-- Top Nav -->
+  <nav class="container-max px-4 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-purple-400 text-3xl" aria-hidden="true">restaurant</span>
+      <h1 class="text-2xl font-bold text-purple-600">Eat India Company</h1>
+    </div>
+
+    <!-- Desktop nav -->
+    <div class="hidden md:flex items-center gap-8">
+      {navLinks.map((l) => (
+        <a href={l.href} class="font-medium text-purple-700 hover:text-purple-400 transition-colors">{l.label}</a>
+      ))}
+    </div>
+
+    <div class="flex items-center gap-3">
+      <button class="px-6 py-3 bg-neutral-50 text-purple-600 font-medium rounded-lg hover:bg-purple-50 transform hover:scale-105 transition-all shadow-md">
+              Visit Store
+            </button>
+
+      <!-- Mobile menu button -->
+      <button id="mobileMenuButton" class="md:hidden flex items-center justify-center w-10 h-10 rounded-full bg-neutral-50 shadow-sm hover:shadow-md transition-shadow" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="material-symbols-outlined text-purple-400"><Menu/></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="md:hidden container-max px-4 pb-4 hidden">
+    <div class="flex flex-col gap-2 bg-neutral-50 rounded-xl p-4 shadow-md">
+      {navLinks.map((l) => (
+        <a href={l.href} class="py-2 px-3 rounded-lg hover:bg-purple-50 text-purple-700">{l.label}</a>
+      ))}
+      <div class="flex gap-2 pt-2 border-t border-purple-100">
+        <button class="flex-1 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-purple-600">Buy Now</button>
+  </div>
+
+  <!-- Hero -->
+  <div class="container-max px-4 py-16 md:py-24 flex flex-col md:flex-row items-center gap-10">
+    <!-- Text -->
+    <div class="md:w-1/2">
+      <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-purple-600 leading-tight">
+        Authentic Indian Snacks for Global Tastes
+      </h2>
+      <p class="mt-6 text-lg text-purple-600/80">
+        Experience the vibrant flavors of India delivered right to your doorstep, anywhere in the world.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-4">
+        <a href="#products" class="px-6 py-3 bg-purple-400 text-neutral-50 font-medium rounded-lg hover:bg-purple-500 transform hover:scale-105 transition-all shadow-md text-center">Shop Now</a>
+        <a href="#services" class="px-6 py-3 border border-purple-400 text-purple-600 font-medium rounded-lg hover:bg-purple-50 transform hover:scale-105 transition-all text-center">Learn More</a>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="md:w-1/2 relative">
+      <img
+        src="https://images.unsplash.com/photo-1605888969139-42cca4308aa2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+        alt="Assorted Indian snacks and sweets"
+        class="rounded-lg shadow-xl transform hover:scale-[1.02] transition-transform duration-500 w-full h-auto object-cover"
+        loading="lazy"
+      />
+      <div class="absolute -bottom-5 -left-5 bg-neutral-50 p-4 rounded-lg shadow-lg transform hover:scale-110 transition-transform">
+        <div class="flex items-center gap-2">
+          <span class="text-pink-400 text-xl" aria-hidden="true">★★★★★</span>
+          <span class="font-medium text-purple-600">4.9/5</span>
+        </div>
+        <p class="text-sm text-purple-500">from 2000+ reviews</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative wave -->
+<div class="wave-container">
+  <!-- Back wave (slower, lighter) -->
+  <svg class="wave wave-back" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" aria-hidden="true">
+    <path fill="#f2e6f666" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,42.7C1120,32,1280,32,1360,32L1440,32L1440,80L1360,80C1280,80,1120,80,960,80C800,80,640,80,480,80C320,80,160,80,80,80L0,80Z"></path>
+  </svg>
+
+  <!-- Front wave (faster, more visible) -->
+  <svg class="wave wave-front" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" aria-hidden="true">
+    <path fill="#f2e6f6a1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,42.7C1120,32,1280,32,1360,32L1440,32L1440,80L1360,80C1280,80,1120,80,960,80C800,80,640,80,480,80C320,80,160,80,80,80L0,80Z"></path>
+  </svg>
+</div>
+
+  <!-- Small inline script: menu toggle -->
+  <script is:inline>
+    const btn = document.getElementById('mobileMenuButton');
+    const menu = document.getElementById('mobileMenu');
+    if (btn && menu) {
+      btn.addEventListener('click', () => {
+        const hidden = menu.classList.toggle('hidden');
+        btn.setAttribute('aria-expanded', hidden ? 'false' : 'true');
+      });
+    }
+  </script>
+</header>

@@ -1,0 +1,109 @@
+/* Tailwind v4 */
+@import "tailwindcss";
+
+/* Theme tokens (Tailwind v4 uses @theme) */
+@theme {
+  /* Fonts */
+  --font-sans: "Ubuntu", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-title: var(--font-sans);
+
+  /* Radii (to mirror your config) */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+  --radius-full: 9999px;
+
+  /* Custom colors used in your design */
+  --color-neutral-50:  #f5f8fb;
+  --color-neutral-100: #eaeff4;
+  --color-neutral-200: #d8e1ea;
+  --color-neutral-300: #c0ccd8;
+  --color-neutral-400: #9db4ce;
+  --color-neutral-500: #829bba;
+  --color-neutral-600: #6b829d;
+  --color-neutral-700: #536984;
+  --color-neutral-800: #43566e;
+  --color-neutral-900: #374662;
+  --color-neutral-950:#192842;
+
+  /* “lavender” custom color used in a card */
+  --color-lavender-100: #ede9fe; /* soft lavender */
+}
+
+/* Global base styles */
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #3b0764; /* deep purple-ish default text for a warm feel */
+  }
+  body {
+    background-color: var(--color-neutral-50);
+  }
+}
+
+/* Utilities for containers */
+@layer utilities {
+  .container-max {
+    max-width: 72rem; /* ~ 1152px (like container) */
+    margin-inline: auto;
+  }
+}
+
+/* --- Accessibility: reduce motion --- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* --- Keyframes --- */
+@keyframes float-y {
+  0%, 100% { transform: translateY(0) }
+  50% { transform: translateY(-12px) }
+}
+@keyframes float-y-slow {
+  0%, 100% { transform: translateY(0) }
+  50% { transform: translateY(-18px) }
+}
+@keyframes gradient-move {
+  0%,100% { background-position: 0% 50% }
+  50% { background-position: 100% 50% }
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px) }
+  to   { opacity: 1; transform: translateY(0) }
+}
+
+/* --- Utilities --- */
+.gradient-text {
+  background-image: linear-gradient(90deg, #7c3aed, #ec4899, #f59e0b);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-move 8s ease infinite;
+}
+.glass {
+  background: rgba(255,255,255,.65);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.3);
+}
+
+.footer-logo-color {
+    /* Example to change a black logo to a pinkish color */
+    filter: invert(100%) sepia(50%) saturate(2000%) hue-rotate(200deg) brightness(1.2) contrast(1.2);
+  }
+
+.header-logo-color {
+  /* This filter converts a black image to Tailwind's purple-600 (#8b5cf6) */
+  filter: invert(48%) sepia(87%) saturate(1500%) hue-rotate(222deg) brightness(90%) contrast(91%);
+}

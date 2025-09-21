@@ -1,0 +1,105 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import {ChevronRight} from 'lucide-astro';
+import {Clock} from 'lucide-astro';
+import {BadgeCheck} from 'lucide-astro';
+import {Truck} from 'lucide-astro';
+import {MonitorCog} from 'lucide-astro';
+import {House} from 'lucide-astro';
+import { Image } from 'astro:assets';
+import logo from "../assets/eicline.png"
+
+const amazonUrl = "https://amazon.eatindia.in/";
+---
+
+<BaseLayout title="Store Maintenance — Eat India Company" description="Our store is under maintenance. You can still purchase from Amazon.">
+  <div id="webcrumbs">
+    <!-- Top bar with brand -->
+    <header class="relative overflow-hidden">
+      <!-- Gradient backdrop -->
+      <div class="absolute inset-0 -z-10 bg-gradient-to-br from-pink-100 via-purple-100 to-pink-100"></div>
+
+      <!-- Soft blobs (static) -->
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+        <div class="absolute -top-24 -left-12 w-72 h-72 rounded-full bg-pink-300/40 blur-3xl mix-blend-multiply"></div>
+        <div class="absolute top-28 -right-10 w-80 h-80 rounded-full bg-purple-300/40 blur-3xl mix-blend-multiply"></div>
+      </div>
+
+      <nav class="container-max px-4 py-6 flex items-center justify-between">
+        <a href="/" aria-label="Eat India Company Homepage">
+      <Image 
+        src={logo} 
+        alt="Eat India Company Logo" 
+        class="w-48 h-auto header-logo-color" 
+      />
+    </a>
+        
+      </nav>
+    </header>
+
+    <!-- Main message -->
+    <section class="relative flex items-center">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-br from-pink-100/40 via-purple-100/40 to-pink-100/40"></div>
+
+      <div class="container-max px-4 py-16 md:py-24 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/70 backdrop-blur-md border border-white/40 text-purple-700 text-xs font-medium">
+          <span class="material-symbols-outlined text-sm"><MonitorCog/></span>
+          Scheduled maintenance
+        </div>
+
+        <h1 class="mt-4 text-4xl md:text-5xl font-extrabold leading-tight text-purple-700">
+          Sorry, our store is under maintenance
+        </h1>
+        <p class="mt-4 text-lg text-purple-900/80 max-w-2xl mx-auto">
+          But don’t worry - you can still purchase your favorites on Amazon.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a href={amazonUrl} target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#FF9900] text-neutral-950 font-semibold hover:brightness-95 shadow-md">
+            <i class="fa-brands fa-amazon text-xl"></i>
+            Shop on Amazon
+            <span class="material-symbols-outlined text-base"><ChevronRight/></span>
+          </a>
+          <a href="/" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-purple-300 text-purple-700 hover:bg-white">
+            <span class="material-symbols-outlined"><House/></span>
+            Go to homepage
+          </a>
+        </div>
+
+        <p class="mt-6 text-sm text-purple-700/70">
+          Need help? Email
+          <a href="mailto:hello@eatindiaco.com" class="underline decoration-purple-300 underline-offset-2 hover:text-purple-800">
+            customercare@eatindia.in
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Reassurance highlights -->
+    <section class="pb-16">
+      <div class="container-max px-4">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="rounded-xl p-4 bg-white/70 backdrop-blur-md border border-white/40">
+            <div class="flex items-center gap-2 text-purple-700 font-medium">
+              <span class="material-symbols-outlined"><Clock/></span> Back soon
+            </div>
+            <p class="mt-1 text-sm text-purple-900/70">We’ll be back online shortly.</p>
+          </div>
+          <div class="rounded-xl p-4 bg-white/70 backdrop-blur-md border border-white/40">
+            <div class="flex items-center gap-2 text-purple-700 font-medium">
+              <span class="material-symbols-outlined"><BadgeCheck/></span> Same products
+            </div>
+            <p class="mt-1 text-sm text-purple-900/70">All our bestsellers are available on Amazon.</p>
+          </div>
+          <div class="rounded-xl p-4 bg-white/70 backdrop-blur-md border border-white/40">
+            <div class="flex items-center gap-2 text-purple-700 font-medium">
+              <span class="material-symbols-outlined"><Truck/></span> Prime delivery
+            </div>
+            <p class="mt-1 text-sm text-purple-900/70">Fast, reliable shipping via Amazon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

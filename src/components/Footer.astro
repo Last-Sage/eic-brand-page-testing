@@ -1,0 +1,59 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/eic.png'
+---
+
+<footer id="contact" class="bg-purple-900 text-neutral-50 pt-16 pb-8">
+  <div class="container-max px-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-6">
+          <Image 
+            src={logo} 
+            alt="Eat India Company Logo" 
+            width={180}   
+            height={180}  
+            class="h-auto footer-logo-color"
+          />
+        </div>
+        <p class="text-purple-200 mb-6">
+          Bringing authentic Indian snacks and flavors to the global audience.
+        </p>
+      </div>
+
+      <div class="text-purple-200">
+        <h3 class="text-neutral-50 font-semibold mb-4">Products</h3>
+        <ul class="space-y-2">
+          <li><a href="#products" class="hover:text-neutral-50">Bestsellers</a></li>
+          <li><a href="/Store" class="hover:text-neutral-50">Gift Boxes</a></li>
+          <li><a href="/Store" class="hover:text-neutral-50">Snacks</a></li>
+        </ul>
+      </div>
+      <div class="text-purple-200">
+        <h3 class="text-neutral-50 font-semibold mb-4">Company</h3>
+        <ul class="space-y-2">
+          <li><a href="#about" class="hover:text-neutral-50">About</a></li>
+          <li><a href="#services" class="hover:text-neutral-50">Services</a></li>
+          <li><a href="#contact" class="hover:text-neutral-50">Contact</a></li>
+        </ul>
+      </div>
+      <div class="text-purple-200">
+        <h3 class="text-neutral-50 font-semibold mb-4">Support</h3>
+        <ul class="space-y-2">
+          <li><a href="#faq" class="hover:text-neutral-50">FAQ</a></li>
+          <li><a href="/Store" class="hover:text-neutral-50">Shipping</a></li>
+          <li><a href="/Store" class="hover:text-neutral-50">Returns</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-purple-800 pt-6 text-sm text-purple-300 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© {new Date().getFullYear()} Eat India Company. All rights reserved.</p>
+      <!-- <div class="flex gap-4">
+        <a href="#" class="hover:text-neutral-50">Privacy</a>
+        <a href="#" class="hover:text-neutral-50">Terms</a>
+        <a href="#" class="hover:text-neutral-50">Cookies</a>
+      </div> -->
+    </div>
+  </div>
+</footer>
