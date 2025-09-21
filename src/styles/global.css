@@ -19,17 +19,17 @@
   --radius-full: 9999px;
 
   /* Custom colors used in your design */
-  --color-neutral-50:  #f5f8fb;
-  --color-neutral-100: #eaeff4;
-  --color-neutral-200: #d8e1ea;
-  --color-neutral-300: #c0ccd8;
-  --color-neutral-400: #9db4ce;
-  --color-neutral-500: #829bba;
-  --color-neutral-600: #6b829d;
-  --color-neutral-700: #536984;
-  --color-neutral-800: #43566e;
-  --color-neutral-900: #374662;
-  --color-neutral-950:#192842;
+  --color-neutral-50:  #FFFFFF;
+  --color-neutral-100: #F3D6B6;
+  --color-neutral-200: #F3D6B6;
+  --color-neutral-300: #F3D6B6;
+  --color-neutral-400: #F3D6B6;
+  --color-neutral-500: #622A15;
+  --color-neutral-600: #622A15;
+  --color-neutral-700: #622A15;
+  --color-neutral-800: #622A15;
+  --color-neutral-900: #622A15;
+  --color-neutral-950: #622A15;
 
   /* “lavender” custom color used in a card */
   --color-lavender-100: #ede9fe; /* soft lavender */
@@ -39,10 +39,10 @@
 @layer base {
   html {
     font-family: var(--font-sans);
-    color: #3b0764; /* deep purple-ish default text for a warm feel */
+    color: #622A15; /* deep purple-ish default text for a warm feel */
   }
   body {
-    background-color: var(--color-neutral-50);
+    background-color: var(--color-neutral-100);
   }
 }
 
@@ -84,7 +84,7 @@
 
 /* --- Utilities --- */
 .gradient-text {
-  background-image: linear-gradient(90deg, #7c3aed, #ec4899, #f59e0b);
+  background-image: linear-gradient(90deg, #622A15, #F3D6B6, #622A15);
   background-size: 200% 200%;
   -webkit-background-clip: text;
   background-clip: text;
@@ -104,6 +104,6 @@
   }
 
 .header-logo-color {
-  /* This filter converts a black image to Tailwind's purple-600 (#8b5cf6) */
-  filter: invert(48%) sepia(87%) saturate(1500%) hue-rotate(222deg) brightness(90%) contrast(91%);
+  /* This filter converts a black image to #622A15 */
+  filter: invert(16%) sepia(51%) saturate(2466%) hue-rotate(351deg) brightness(93%) contrast(91%);
 }

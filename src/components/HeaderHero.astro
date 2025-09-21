@@ -8,29 +8,29 @@ const navLinks = [
   { href: "#contact", label: "Contact" },
 ];
 ---
-<header class="relative overflow-hidden bg-gradient-to-r from-pink-100 to-purple-100">
+<header class="relative overflow-hidden bg-gradient-to-r from-neutral-100 to-neutral-200">
   <!-- Top Nav -->
   <nav class="container-max px-4 py-6 flex items-center justify-between">
     <div class="flex items-center gap-2">
-      <span class="material-symbols-outlined text-purple-400 text-3xl" aria-hidden="true">restaurant</span>
-      <h1 class="text-2xl font-bold text-purple-600">Eat India Company</h1>
+      <span class="material-symbols-outlined text-neutral-500 text-3xl" aria-hidden="true">restaurant</span>
+      <h1 class="text-2xl font-bold text-neutral-900">Eat India Company</h1>
     </div>
 
     <!-- Desktop nav -->
     <div class="hidden md:flex items-center gap-8">
       {navLinks.map((l) => (
-        <a href={l.href} class="font-medium text-purple-700 hover:text-purple-400 transition-colors">{l.label}</a>
+        <a href={l.href} class="font-medium text-neutral-700 hover:text-neutral-500 transition-colors">{l.label}</a>
       ))}
     </div>
 
     <div class="flex items-center gap-3">
-      <button class="px-6 py-3 bg-neutral-50 text-purple-600 font-medium rounded-lg hover:bg-purple-50 transform hover:scale-105 transition-all shadow-md">
+      <button class="px-6 py-3 bg-neutral-50 text-neutral-900 font-medium rounded-lg hover:bg-neutral-100 transform hover:scale-105 transition-all shadow-md">
               Visit Store
             </button>
 
       <!-- Mobile menu button -->
       <button id="mobileMenuButton" class="md:hidden flex items-center justify-center w-10 h-10 rounded-full bg-neutral-50 shadow-sm hover:shadow-md transition-shadow" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-        <span class="material-symbols-outlined text-purple-400"><Menu/></span>
+        <span class="material-symbols-outlined text-neutral-500"><Menu/></span>
       </button>
     </div>
   </nav>
@@ -39,25 +39,25 @@ const navLinks = [
   <div id="mobileMenu" class="md:hidden container-max px-4 pb-4 hidden">
     <div class="flex flex-col gap-2 bg-neutral-50 rounded-xl p-4 shadow-md">
       {navLinks.map((l) => (
-        <a href={l.href} class="py-2 px-3 rounded-lg hover:bg-purple-50 text-purple-700">{l.label}</a>
+        <a href={l.href} class="py-2 px-3 rounded-lg hover:bg-neutral-100 text-neutral-700">{l.label}</a>
       ))}
-      <div class="flex gap-2 pt-2 border-t border-purple-100">
-        <button class="flex-1 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-purple-600">Buy Now</button>
+      <div class="flex gap-2 pt-2 border-t border-neutral-200">
+        <button class="flex-1 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-neutral-900">Buy Now</button>
   </div>
 
   <!-- Hero -->
   <div class="container-max px-4 py-16 md:py-24 flex flex-col md:flex-row items-center gap-10">
     <!-- Text -->
     <div class="md:w-1/2">
-      <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-purple-600 leading-tight">
+      <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-neutral-900 leading-tight">
         Authentic Indian Snacks for Global Tastes
       </h2>
-      <p class="mt-6 text-lg text-purple-600/80">
+      <p class="mt-6 text-lg text-neutral-700/80">
         Experience the vibrant flavors of India delivered right to your doorstep, anywhere in the world.
       </p>
       <div class="mt-8 flex flex-col sm:flex-row gap-4">
-        <a href="#products" class="px-6 py-3 bg-purple-400 text-neutral-50 font-medium rounded-lg hover:bg-purple-500 transform hover:scale-105 transition-all shadow-md text-center">Shop Now</a>
-        <a href="#services" class="px-6 py-3 border border-purple-400 text-purple-600 font-medium rounded-lg hover:bg-purple-50 transform hover:scale-105 transition-all text-center">Learn More</a>
+        <a href="#products" class="px-6 py-3 bg-neutral-500 text-neutral-50 font-medium rounded-lg hover:bg-neutral-600 transform hover:scale-105 transition-all shadow-md text-center">Shop Now</a>
+        <a href="#services" class="px-6 py-3 border border-neutral-500 text-neutral-900 font-medium rounded-lg hover:bg-neutral-100 transform hover:scale-105 transition-all text-center">Learn More</a>
       </div>
     </div>
 
@@ -71,10 +71,10 @@ const navLinks = [
       />
       <div class="absolute -bottom-5 -left-5 bg-neutral-50 p-4 rounded-lg shadow-lg transform hover:scale-110 transition-transform">
         <div class="flex items-center gap-2">
-          <span class="text-pink-400 text-xl" aria-hidden="true">★★★★★</span>
-          <span class="font-medium text-purple-600">4.9/5</span>
+          <span class="text-neutral-500 text-xl" aria-hidden="true">★★★★★</span>
+          <span class="font-medium text-neutral-900">4.9/5</span>
         </div>
-        <p class="text-sm text-purple-500">from 2000+ reviews</p>
+        <p class="text-sm text-neutral-500">from 2000+ reviews</p>
       </div>
     </div>
   </div>
@@ -83,12 +83,12 @@ const navLinks = [
 <div class="wave-container">
   <!-- Back wave (slower, lighter) -->
   <svg class="wave wave-back" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" aria-hidden="true">
-    <path fill="#f2e6f666" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,42.7C1120,32,1280,32,1360,32L1440,32L1440,80L1360,80C1280,80,1120,80,960,80C800,80,640,80,480,80C320,80,160,80,80,80L0,80Z"></path>
+    <path fill="#F3D6B6" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,42.7C1120,32,1280,32,1360,32L1440,32L1440,80L1360,80C1280,80,1120,80,960,80C800,80,640,80,480,80C320,80,160,80,80,80L0,80Z"></path>
   </svg>
 
   <!-- Front wave (faster, more visible) -->
   <svg class="wave wave-front" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" aria-hidden="true">
-    <path fill="#f2e6f6a1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,42.7C1120,32,1280,32,1360,32L1440,32L1440,80L1360,80C1280,80,1120,80,960,80C800,80,640,80,480,80C320,80,160,80,80,80L0,80Z"></path>
+    <path fill="#622A15" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,42.7C1120,32,1280,32,1360,32L1440,32L1440,80L1360,80C1280,80,1120,80,960,80C800,80,640,80,480,80C320,80,160,80,80,80L0,80Z"></path>
   </svg>
 </div>
 

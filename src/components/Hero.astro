@@ -15,12 +15,12 @@ const navLinks = [
 ---
 <header class="relative overflow-hidden">
   <!-- Animated gradient backdrop -->
-  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-pink-100 via-purple-100 to-pink-100"></div>
+  <div class="absolute inset-0 -z-10 bg-gradient-to-r from-neutral-100 via-neutral-200 to-neutral-100"></div>
 
   <!-- Soft animated blobs -->
   <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
-    <div class="absolute -top-24 -left-12 w-72 h-72 rounded-full bg-pink-300/40 blur-3xl mix-blend-multiply motion-safe:animate-[float-y_10s_ease-in-out_infinite]"></div>
-    <div class="absolute top-20 -right-10 w-80 h-80 rounded-full bg-purple-300/40 blur-3xl mix-blend-multiply motion-safe:animate-[float-y-slow_12s_ease-in-out_infinite]"></div>
+    <div class="absolute -top-24 -left-12 w-72 h-72 rounded-full bg-neutral-300/40 blur-3xl mix-blend-multiply motion-safe:animate-[float-y_10s_ease-in-out_infinite]"></div>
+    <div class="absolute top-20 -right-10 w-80 h-80 rounded-full bg-neutral-400/40 blur-3xl mix-blend-multiply motion-safe:animate-[float-y-slow_12s_ease-in-out_infinite]"></div>
     <div class="absolute bottom-0 left-1/3 w-72 h-72 rounded-full bg-amber-200/40 blur-3xl mix-blend-multiply motion-safe:animate-[float-y_9s_ease-in-out_infinite]"></div>
   </div>
 
@@ -37,16 +37,16 @@ const navLinks = [
     <!-- Desktop nav -->
     <div class="hidden md:flex items-center gap-6">
       {navLinks.map((l) => (
-        <a href={l.href} class="font-medium text-purple-800/80 hover:text-purple-500 transition-colors">{l.label}</a>
+        <a href={l.href} class="font-medium text-neutral-700/80 hover:text-neutral-500 transition-colors">{l.label}</a>
       ))}
     </div>
 
     <div class="flex items-center gap-3">
-      <a href="/Store" class="hidden md:flex px-6 py-3 bg-neutral-50 text-purple-600 font-medium rounded-lg hover:bg-purple-50 transform hover:scale-105 transition-all shadow-md items-center justify-center" aria-label="Visit Store">
+      <a href="/Store" class="hidden md:flex px-6 py-3 bg-neutral-50 text-neutral-900 font-medium rounded-lg hover:bg-neutral-100 transform hover:scale-105 transition-all shadow-md items-center justify-center" aria-label="Visit Store">
    Visit Store
 </a>
       <button id="mobileMenuButton" class="md:hidden flex items-center justify-center w-10 h-10 rounded-full bg-neutral-50 shadow-sm hover:shadow-md transition-shadow" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-        <span class="material-symbols-outlined text-purple-400"><Menu/></span>
+        <span class="material-symbols-outlined text-neutral-500"><Menu/></span>
       </button>
     </div>
   </nav>
@@ -55,11 +55,11 @@ const navLinks = [
   <div id="mobileMenu" class="md:hidden container-max px-4 pb-4 hidden">
     <div class="flex flex-col gap-2 bg-neutral-50 rounded-xl p-4 shadow-md">
       {navLinks.map((l) => (
-        <a href={l.href} class="py-2 px-3 rounded-lg hover:bg-purple-50 text-purple-700">{l.label}</a>
+        <a href={l.href} class="py-2 px-3 rounded-lg hover:bg-neutral-100 text-neutral-700">{l.label}</a>
       ))}
-      <div class="flex gap-2 pt-2 border-t border-purple-100">
-        <a href="/Store"><div class="flex gap-2 pt-2 border-t border-purple-100">
-        <button class="flex-1 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-purple-600">Buy Now</button>
+      <div class="flex gap-2 pt-2 border-t border-neutral-200">
+        <a href="/Store"><div class="flex gap-2 pt-2 border-t border-neutral-200">
+        <button class="flex-1 py-2 rounded-lg bg-neutral-100 hover:bg-neutral-200 text-neutral-900">Buy Now</button>
   </div></a>
       </div>
     </div>
@@ -69,7 +69,7 @@ const navLinks = [
   <div class="container-max px-4 pt-12 pb-20 md:pt-16 md:pb-28 flex flex-col md:flex-row items-center gap-10 relative">
     <!-- Copy -->
     <div class="md:w-1/2">
-      <p class="inline-flex items-center gap-2 text-xs font-medium text-purple-600 bg-white/60 rounded-full px-3 py-1 glass animate-[fade-up_.7s_ease-out_both]">
+      <p class="inline-flex items-center gap-2 text-xs font-medium text-neutral-900 bg-white/60 rounded-full px-3 py-1 glass animate-[fade-up_.7s_ease-out_both]">
         <span class="material-symbols-outlined text-sm"><Flame/></span>
         Fresh • Small-batch • Quick shipping
       </p>
@@ -77,21 +77,21 @@ const navLinks = [
         Authentic <span class="gradient-text">Indian Snacks</span><br class="hidden sm:block" />
         for Global Tastes
       </h2>
-      <p class="mt-5 text-lg text-purple-800/80 max-w-prose animate-[fade-up_.8s_.1s_ease-out_both]">
+      <p class="mt-5 text-lg text-neutral-700/80 max-w-prose animate-[fade-up_.8s_.1s_ease-out_both]">
         From masala‑kissed namkeen to premium mithai, bring the joy of India home - wherever you are.
       </p>
       <div class="mt-7 flex flex-col sm:flex-row gap-3 animate-[fade-up_.8s_.15s_ease-out_both]">
-        <a href="/Store" class="px-6 py-3 bg-purple-500 text-neutral-50 font-medium rounded-lg hover:bg-purple-600 shadow-md text-center">Shop Now</a>
-        <a href="#about" class="px-6 py-3 border border-purple-400 text-purple-700 font-medium rounded-lg hover:bg-purple-50 text-center">Our Story</a>
+        <a href="/Store" class="px-6 py-3 bg-neutral-500 text-neutral-50 font-medium rounded-lg hover:bg-neutral-600 shadow-md text-center">Shop Now</a>
+        <a href="#about" class="px-6 py-3 border border-neutral-500 text-neutral-900 font-medium rounded-lg hover:bg-neutral-100 text-center">Our Story</a>
       </div>
 
       <!-- Social proof -->
       <div class="mt-6 flex items-center gap-4">
         <div class="glass rounded-xl px-4 py-2 flex items-center gap-2">
-          <span class="text-pink-500">★★★★★</span>
-          <span class="text-sm text-purple-700">4.9/5 from 500+ reviews</span>
+          <span class="text-neutral-500">★★★★★</span>
+          <span class="text-sm text-neutral-900">4.9/5 from 500+ reviews</span>
         </div>
-        <a href="#faq" class="text-sm text-purple-700 hover:text-purple-500">Why people love us</a>
+        <a href="#faq" class="text-sm text-neutral-900 hover:text-neutral-500">Why people love us</a>
       </div>
     </div>
 
@@ -104,8 +104,8 @@ const navLinks = [
         loading="lazy"
       />
       <!-- Floating mini badges -->
-      <span aria-hidden="true" class="hidden sm:flex absolute -left-2 -top-3 md:-left-4 md:-top-4 px-3 py-1 rounded-full bg-white/80 shadow glass text-xs text-purple-700 motion-safe:animate-[float-y_6s_ease-in-out_infinite]">100% Authentic</span>
-      <span aria-hidden="true" class="hidden sm:flex absolute right-3 -bottom-4 md:right-6 md:-bottom-6 px-3 py-1 rounded-full bg-white/80 shadow glass text-xs text-pink-700 motion-safe:animate-[float-y-slow_7s_ease-in-out_infinite]">Made with ♥️</span>
+      <span aria-hidden="true" class="hidden sm:flex absolute -left-2 -top-3 md:-left-4 md:-top-4 px-3 py-1 rounded-full bg-white/80 shadow glass text-xs text-neutral-900 motion-safe:animate-[float-y_6s_ease-in-out_infinite]">100% Authentic</span>
+      <span aria-hidden="true" class="hidden sm:flex absolute right-3 -bottom-4 md:right-6 md:-bottom-6 px-3 py-1 rounded-full bg-white/80 shadow glass text-xs text-neutral-700 motion-safe:animate-[float-y-slow_7s_ease-in-out_infinite]">Made with ♥️</span>
     </div>
   </div>
 
